@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./mynxlib/data/minx.rb"
 
 class MasterKilominxBuilder
@@ -7,7 +8,6 @@ class MasterKilominxBuilder
     end
 
     # build an instance of full minx (complete)
-    # @author: LucaGoubelle
     def build()
         u = buildFace("grey")
         f = buildFace("magenta")

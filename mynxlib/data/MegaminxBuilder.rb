@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./mynxlib/data/minx.rb"
 
 class MegaminxBuilder
@@ -7,7 +8,6 @@ class MegaminxBuilder
     end
 
     # build an instance of full minx (complete)
-    # @author: LucaGoubelle
     def build()
         u = buildFace("grey")
         f = buildFace("magenta")
@@ -24,4 +24,5 @@ class MegaminxBuilder
 
         return Minx.new(u, f, l, r, dl, dr, al, ar, bl, br, b, d)
     end
+    
 end

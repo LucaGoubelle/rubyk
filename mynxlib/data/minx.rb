@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 
 class Minx
     attr_accessor :up
@@ -15,7 +16,6 @@ class Minx
 
     #############################
     # Minx's puzzle data models #
-    # @author: LucaGoubelle     #
     #############################
 
     def initialize(u, f, l, r, dl, dr, al, ar, bl, br, b, d)
@@ -34,7 +34,6 @@ class Minx
     end
 
     # return an Hash of minx object
-    # @author: LucaGoubelle
     def toHash()
         result = {
             "up" => @up,

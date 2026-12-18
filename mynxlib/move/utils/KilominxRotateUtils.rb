@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./mynxlib/move/utils/MinxRotateUtils.rb"
 
 class KilominxRotateUtils < MinxRotateUtils
@@ -28,6 +29,11 @@ class KilominxRotateUtils < MinxRotateUtils
         newFace[4] = face[0]
 
         return newFace
+    end
+
+    def self.rotateTwice(face)
+        newFace = self.rotate(face)
+        return self.rotate(newFace)
     end
 
     def self.transfert(face, newFace)

@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 
 class MinxRotateUtils
 

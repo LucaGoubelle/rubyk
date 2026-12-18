@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 
 class CentersCaster
 
@@ -28,7 +29,7 @@ class CentersCaster
         content = ""
         centers.each do |row|
             row.each do |elem|
-                content += if elem == colorToFilter then "1" else "0" end
+                content << if elem == colorToFilter then "1" else "0" end
             end
         end
         return content

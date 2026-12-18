@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./rubyklib/data/Colors.rb"
 
 class CubePrinter
@@ -15,24 +16,22 @@ class CubePrinter
     end
     
     # print the cube in console
-    # @author: LucaGoubelle
-
     def print(cube)
         begin
             content = ""
             size = cube.front.size
             for row in cube.up do
-                content += printRowUpDown(row)
+                content << printRowUpDown(row)
             end
             for i in 0..size-1 do
                 rowL = cube.left[i]
                 rowF = cube.front[i]
                 rowR = cube.right[i]
                 rowB = cube.back[i]
-                content += printRowLFRB(rowL, rowF, rowR, rowB)
+                content << printRowLFRB(rowL, rowF, rowR, rowB)
             end
             for row in cube.down do
-                content += printRowUpDown(row)
+                content << printRowUpDown(row)
             end
             puts content
         rescue Exception => e
@@ -42,36 +41,34 @@ class CubePrinter
 
 
     # decomposed logic here
-
     private def printRowUpDown(row)
         content = ""
         for i in 0..row.size-1 do
-            content += " "
+            content << " "
         end
         for elem in row do
-            content += @hmap[elem]
+            content << @hmap[elem]
         end
-        content += "\n"
+        content << "\n"
         return content
     end
 
     private def printRowLFRB(rowL, rowF, rowR, rowB)
         content = ""
         for elem in rowL do
-            content += @hmap[elem]
+            content << @hmap[elem]
         end
         for elem in rowF do
-            content += @hmap[elem]
+            content << @hmap[elem]
         end
         for elem in rowR do
-            content += @hmap[elem]
+            content << @hmap[elem]
         end
         for elem in rowB do
-            content += @hmap[elem]
+            content << @hmap[elem]
         end
-        content += "\n"
+        content << "\n"
         return content
     end
-
 
 end

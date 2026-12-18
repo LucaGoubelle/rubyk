@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./solvers/solver3x3/handlers/handler.rb"
 
 class YellowCrossHandler < Handler
@@ -8,8 +9,6 @@ class YellowCrossHandler < Handler
 
     # make a yellow cross on top face
     # limit number of OLL to search
-    # @author: LucaGoubelle
-
     def handle(cube)
         cube = create(cube)
         cube = correct(cube)
@@ -22,10 +21,10 @@ class YellowCrossHandler < Handler
         leftSticker = cube.up[1][0]
         rightSticker = cube.up[1][2]
         downSticker = cube.up[2][1]
-        config += if upSticker == "yellow" then "1" else "0" end
-        config += if leftSticker == "yellow" then "1" else "0" end
-        config += if rightSticker == "yellow" then "1" else "0" end
-        config += if downSticker == "yellow" then "1" else "0" end
+        config << if upSticker == "yellow" then "1" else "0" end
+        config << if leftSticker == "yellow" then "1" else "0" end
+        config << if rightSticker == "yellow" then "1" else "0" end
+        config << if downSticker == "yellow" then "1" else "0" end
 
         hmap = {
             "1100" => "F R U R' U' R U R' U' F'",
@@ -42,10 +41,10 @@ class YellowCrossHandler < Handler
 
     private def correct(cube)
         result = ""
-        result += cube.front[0][1]+"_"
-        result += cube.right[0][1]+"_"
-        result += cube.back[0][1]+"_"
-        result += cube.left[0][1]
+        result << cube.front[0][1]+"_"
+        result << cube.right[0][1]+"_"
+        result << cube.back[0][1]+"_"
+        result << cube.left[0][1]
 
         chair = "R U2 R' U' R U' R'"
         hmap = {}

@@ -1,5 +1,5 @@
+# @author: LucaGoubelle
 require "./rubyklib/move/mover.rb"
-
 
 class CubeScrambler
     attr_reader :mover
@@ -22,8 +22,8 @@ class CubeScrambler
             "Fw' Lw' Uw' F' U' L F' Dw' B2 Rw D F2 Lw2 Dw U R L2 F2 U2 L' Fw' U2 F2 R Fw2"
         ]
         @hugeScrambles = "R Dw2 L' Fw2 Bww' Lww Dww' F Bw Dww F Dww2 Rww Lw2 Fw' Rw D2 B D2 Bww2 Fw Dww ";
-        @hugeScrambles += "Fw' Lww' Bww2 F' Lw Dww Uww' Rw F' U Rww' Fw2 D' Bww D2 Lw Bw Lw Bww' U' F Rww Bw2 ";
-        @hugeScrambles += "Dww2 Fw Bw2 Lww' B2 Uww' Fw B2 Dw' Uww Lw' Uw2 Bw2 D' L' Uw' Lw2 U2 Dw' L Fww R2 " +
+        @hugeScrambles << "Fw' Lww' Bww2 F' Lw Dww Uww' Rw F' U Rww' Fw2 D' Bww D2 Lw Bw Lw Bww' U' F Rww Bw2 ";
+        @hugeScrambles << "Dww2 Fw Bw2 Lww' B2 Uww' Fw B2 Dw' Uww Lw' Uw2 Bw2 D' L' Uw' Lw2 U2 Dw' L Fww R2 " +
                 "Bw2 Lww2 F2 U Lww2 Bw2 Rw' F2 Uw2 Dw F2 Lww' Rw2 ";
 
     end

@@ -120,7 +120,7 @@ class Mover
     def multiMoves(cube, moves)
         begin
             movesArr = moves.split(" ")
-            for mv in movesArr do
+            movesArr.each do |mv|
                 cube = simpleMove(cube, mv)
             end
             return cube

@@ -5,8 +5,8 @@ class CrownCaster
     # cast color values of crown to string bits if yellow color or not
     def cast(crown)
         result = ""
-        for row in crown do
-            for elem in row do
+        crown.each do |row|
+            row.each do |elem|
                 result << if elem == "yellow" then "1" else "0" end
             end
             result << "_"

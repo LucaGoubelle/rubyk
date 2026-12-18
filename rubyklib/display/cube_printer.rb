@@ -20,7 +20,7 @@ class CubePrinter
         begin
             content = ""
             size = cube.front.size
-            for row in cube.up do
+            cube.up.each do |row|
                 content << printRowUpDown(row)
             end
             for i in 0..size-1 do
@@ -30,7 +30,7 @@ class CubePrinter
                 rowB = cube.back[i]
                 content << printRowLFRB(rowL, rowF, rowR, rowB)
             end
-            for row in cube.down do
+            cube.down.each do |row|
                 content << printRowUpDown(row)
             end
             puts content
@@ -46,7 +46,7 @@ class CubePrinter
         for i in 0..row.size-1 do
             content << " "
         end
-        for elem in row do
+        row.each do |elem|
             content << @hmap[elem]
         end
         content << "\n"
@@ -55,16 +55,16 @@ class CubePrinter
 
     private def printRowLFRB(rowL, rowF, rowR, rowB)
         content = ""
-        for elem in rowL do
+        rowL.each do |elem|
             content << @hmap[elem]
         end
-        for elem in rowF do
+        rowF.each do |elem|
             content << @hmap[elem]
         end
-        for elem in rowR do
+        rowR.each do |elem|
             content << @hmap[elem]
         end
-        for elem in rowB do
+        rowB.each do |elem|
             content << @hmap[elem]
         end
         content << "\n"

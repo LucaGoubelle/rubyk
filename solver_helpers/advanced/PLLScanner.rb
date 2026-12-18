@@ -16,7 +16,7 @@ class PLLScanner
 
     private def scanRow(face)
         result = ""
-        for elem in face[0] do
+        face[0].each do |elem|
             result << @hmap[elem]
         end
         return result

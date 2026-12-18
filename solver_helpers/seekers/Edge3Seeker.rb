@@ -19,8 +19,7 @@ class Edge3Seeker
                 break
             end
         end
-        result = targetedOrients+"::"+targetedColors
-        return result
+        return targetedOrients+"::"+targetedColors
     end
 
 end

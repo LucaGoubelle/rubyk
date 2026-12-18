@@ -14,8 +14,7 @@ class OLLScanner
     # scan OLL config, return a string bits if yellow color or not
     def scanOLL(cube)
         crown = @scanner.scanCrown(cube)
-        result = @caster.cast(crown)
-        return result
+        return @caster.cast(crown)
     end
 
 end

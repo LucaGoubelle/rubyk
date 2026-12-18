@@ -16,9 +16,7 @@ class CubeColorDetector
 
     def detectColorOnEdge(edge, colors)
         results = edge.split("_")
-        cond1 = results.include?(colors[0])
-        cond2 = results.include?(colors[1])
-        return cond1 && cond2
+        return results.include?(colors[0]) && results.include?(colors[1])
     end
 
     def detectColorOnCorner(corner, colors)

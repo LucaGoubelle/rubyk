@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 
 # todo: test it when needed (almost sure that there's a bug)
 class CrownScanner

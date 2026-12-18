@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 
 class PLLScanner
     attr_reader :hmap
@@ -22,7 +23,6 @@ class PLLScanner
     end
 
     # scan a PLL config, return a string of char colors
-    # @author: LucaGoubelle
     def scanPLL(cube)
         result = ""
         result << scanRow(cube.front)

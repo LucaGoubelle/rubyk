@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./solver_helpers/scanners/Cube2x2Scanner.rb"
 
 class Corner2Seeker
@@ -21,4 +22,5 @@ class Corner2Seeker
         result = targetedOrients+"::"+targetedColors
         return result
     end
+    
 end

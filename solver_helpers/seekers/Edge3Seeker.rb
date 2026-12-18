@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./solver_helpers/scanners/Cube3x3Scanner.rb"
 
 class Edge3Seeker

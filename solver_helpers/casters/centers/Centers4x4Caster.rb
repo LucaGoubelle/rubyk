@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./solverHelpers/casters/centers/CentersCaster.rb"
 
 class Centers4x4Caster < CentersCaster

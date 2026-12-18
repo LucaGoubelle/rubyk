@@ -1,9 +1,8 @@
-
+# @author: LucaGoubelle
 
 class Cube2x2Scanner
     
     # scan a corner based on an orient param
-    # @author: LucaGoubelle
     def scanCorner(cube, orient)
         size = cube.front.length
         hmap = {
@@ -22,7 +21,6 @@ class Cube2x2Scanner
     end
 
     # return full information about all the corners
-    # @author: LucaGoubelle
     def scanCorners(cube)
         hmap = {
             "up_front_right" => scanCorner(cube, "up_front_right"),

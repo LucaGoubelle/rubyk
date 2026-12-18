@@ -1,7 +1,7 @@
+# @author: LucaGoubelle #
 
 #########################
 # CUBE ALGORITHMS       #
-# @author: LucaGoubelle #
 #########################
 
 class CubeAlgorithms

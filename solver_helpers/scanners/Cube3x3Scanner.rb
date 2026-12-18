@@ -1,9 +1,9 @@
+# @author: LucaGoubelle
 require "./solver_helpers/scanners/Cube2x2Scanner.rb"
 
 class Cube3x3Scanner < Cube2x2Scanner
 
     # scan a center on 3x3 cube based on orient param
-    # @author: LucaGoubelle
     def scanCenter(cube, orient)
         hmap = {
             "up" => cube.up[1][1],
@@ -18,7 +18,6 @@ class Cube3x3Scanner < Cube2x2Scanner
     end
 
     # scan an edge based on orient param
-    # @author: LucaGoubelle
     def scanEdge(cube, orient)
         hmap = {}
         hmap["up_front"] = cube.up[2][1]+"_"+cube.front[0][1]
@@ -41,7 +40,6 @@ class Cube3x3Scanner < Cube2x2Scanner
     end
 
     # return full information about all the edges
-    # @author: LucaGoubelle
     def scanEdges(cube)
         hmap = {}
         

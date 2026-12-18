@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./rubyklib/data/cube.rb"
 
 class CubeBuilder
@@ -7,8 +8,6 @@ class CubeBuilder
     end
 
     # build an instance of full cube (complete)
-    # @author: LucaGoubelle
-
     def build(size)
         begin
             b = buildFace(size, "green")
@@ -22,4 +21,5 @@ class CubeBuilder
             raise "ERR: invalid size argument..."
         end
     end
+    
 end

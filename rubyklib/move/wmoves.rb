@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 require "./rubyklib/move/rotateHelpers.rb"
 
 class WMoves

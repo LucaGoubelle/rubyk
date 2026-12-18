@@ -1,3 +1,5 @@
+# @author: LucaGoubelle
+
 require "./rubyklib/move/rotateHelpers.rb"
 
 #################################
@@ -100,4 +102,3 @@ class AxisMoves
     end
 
 end
-

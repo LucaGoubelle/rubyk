@@ -1,3 +1,4 @@
+# @author: LucaGoubelle
 
 class Cube
     attr_accessor :back
@@ -9,7 +10,6 @@ class Cube
 
     ############################
     # Rubik's Cube data models #
-    # @author: LucaGoubelle    #
     ############################
 
     def initialize(b,u,l,f,r,d)
@@ -22,7 +22,6 @@ class Cube
     end
 
     # return an Hash of cube object
-    # @author: LucaGoubelle
     def toHash()
         result = {
             "back" => @back,

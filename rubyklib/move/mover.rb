@@ -1,3 +1,5 @@
+# @author: LucaGoubelle
+
 require "./rubyklib/move/std_moves.rb"
 require "./rubyklib/move/axis_moves.rb"
 require "./rubyklib/move/wmoves.rb"
@@ -14,8 +16,6 @@ class Mover
     end
 
     # Do one specific move on a passed cube object
-    # @author: LucaGoubelle
-
     def simpleMove(cube, move)
         case move
 
@@ -117,8 +117,6 @@ class Mover
     end
 
     # do multiple moves on a passed cube object
-    # @author: LucaGoubelle
-
     def multiMoves(cube, moves)
         begin
             movesArr = moves.split(" ")
@@ -130,4 +128,5 @@ class Mover
             raise "ERR: invalid param cube, mv(s)..."
         end
     end
+    
 end
